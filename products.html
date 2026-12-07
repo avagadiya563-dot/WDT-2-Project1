@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore smartphones, genuine accessories, and mobile repair services at Akshat Mobiles.">
+  <title>Products &amp; Services | Akshat Mobiles</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <nav>
+      <a href="index.html" class="logo">Akshat<span>.Mobiles</span></a>
+      <ul id="navMenu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="products.html" class="active">Products &amp; Services</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="login.html">Login</a></li>
+        <li><a href="register.html">Register</a></li>
+      </ul>
+      <div class="nav-actions">
+        <div class="search-wrap">
+          <input type="search" id="siteSearchInput" class="search-input" placeholder="Search phones, repair..." aria-label="Search Akshat Mobiles">
+          <div id="searchResults" class="search-results" aria-live="polite"></div>
+        </div>
+        <button type="button" id="themeToggle" class="theme-toggle" aria-label="Switch to dark mode">🌙 Dark</button>
+        <button type="button" id="menuToggle" class="menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false">☰</button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Products &amp; Services</h1>
+    <p class="muted">Browse our bestselling smartphones, original accessories, and express repair packages. Filter by category or use the search bar above.</p>
+
+    <div class="filter-bar" role="group" aria-label="Filter catalog">
+      <button type="button" class="filter-btn active" data-filter="all">All Items</button>
+      <button type="button" class="filter-btn" data-filter="smartphones">Smartphones</button>
+      <button type="button" class="filter-btn" data-filter="accessories">Accessories</button>
+      <button type="button" class="filter-btn" data-filter="repair">Repair Services</button>
+    </div>
+
+    <div class="grid" id="catalogGrid">
+      <div class="card" data-category="smartphones">
+        <img src="images/gallery-iphone.svg" alt="Apple iPhone 16 Pro" class="product-img">
+        <h3>Apple iPhone 16 Pro (256GB)</h3>
+        <p class="muted">A18 Pro processor, 48MP Fusion camera, Desert &amp; Natural Titanium finishes.</p>
+        <div class="price-row">
+          <span class="price">₹1,19,900</span>
+          <span class="stock-badge">0% EMI</span>
+        </div>
+      </div>
+
+      <div class="card" data-category="smartphones">
+        <img src="images/gallery-samsung.svg" alt="Samsung Galaxy S25 Ultra" class="product-img">
+        <h3>Samsung Galaxy S25 Ultra</h3>
+        <p class="muted">200MP ProVisual camera, Snapdragon flagship chip, S Pen &amp; Galaxy AI.</p>
+        <div class="price-row">
+          <span class="price">₹1,24,999</span>
+          <span class="stock-badge">In Stock</span>
+        </div>
+      </div>
+
+      <div class="card" data-category="smartphones">
+        <img src="images/gallery-oneplus.svg" alt="OnePlus 13 5G" class="product-img">
+        <h3>OnePlus 13 5G (12GB / 256GB)</h3>
+        <p class="muted">100W SuperVOOC fast charging, 6000mAh silicon battery, Hasselblad optics.</p>
+        <div class="price-row">
+          <span class="price">₹69,999</span>
+          <span class="stock-badge">Best Seller</span>
+        </div>
+      </div>
+
+      <div class="card" data-category="smartphones">
+        <div class="icon">📲</div>
+        <h3>Redmi Note 14 Pro+ 5G</h3>
+        <p class="muted">1.5K curved AMOLED display, IP68 protection, 50MP OIS portrait camera.</p>
+        <div class="price-row">
+          <span class="price">₹29,999</span>
+          <span class="stock-badge">Student Deal</span>
+        </div>
+      </div>
+
+      <div class="card" data-category="accessories">
+        <img src="images/gallery-audio.svg" alt="ANC Earbuds and Smartwatches" class="product-img">
+        <h3>Pro ANC Wireless Earbuds</h3>
+        <p class="muted">48dB active noise cancellation, 40-hour total playback, dual-device pairing.</p>
+        <div class="price-row">
+          <span class="price">₹2,499</span>
+          <span class="stock-badge">1-Yr Warranty</span>
+        </div>
+      </div>
+
+      <div class="card" data-category="accessories">
+        <div class="icon">⚡</div>
+        <h3>65W GaN Fast Charger &amp; Cable</h3>
+        <p class="muted">Compact USB-C PD + PPS adapter compatible with iPhone, Samsung, and laptops.</p>
+        <div class="price-row">
+          <span class="price">₹1,699</span>
+          <span class="stock-badge">Certified</span>
+        </div>
+      </div>
+
+      <div class="card" data-category="accessories">
+        <div class="icon">⌚</div>
+        <h3>AMOLED Calling Smartwatch</h3>
+        <p class="muted">1.43-inch always-on AMOLED, Bluetooth calling, SpO2 &amp; fitness tracking.</p>
+        <div class="price-row">
+          <span class="price">₹3,299</span>
+          <span class="stock-badge">In Stock</span>
+        </div>
+      </div>
+
+      <div class="card" data-category="repair">
+        <img src="images/gallery-repair.svg" alt="Express Screen Replacement" class="product-img">
+        <h3>Express Screen Replacement</h3>
+        <p class="muted">Original OLED &amp; LCD display replacement completed within 60 minutes.</p>
+        <div class="price-row">
+          <span class="price">From ₹1,899</span>
+          <span class="stock-badge">90-Day Warranty</span>
+        </div>
+      </div>
+
+      <div class="card" data-category="repair">
+        <div class="icon">🔋</div>
+        <h3>Original Battery Replacement</h3>
+        <p class="muted">Fix rapid battery drain or swelling with zero-cycle genuine batteries.</p>
+        <div class="price-row">
+          <span class="price">From ₹1,199</span>
+          <span class="stock-badge">45-Min Service</span>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <div>
+        <h4>Akshat Mobiles</h4>
+        <p class="muted">Shop No. 12, Crystal Tech Plaza, Yagnik Road<br>Rajkot, Gujarat — 360001</p>
+      </div>
+      <div>
+        <h4>Store</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="products.html">Products &amp; Services</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Customer Account</h4>
+        <ul>
+          <li><a href="login.html">Customer Login</a></li>
+          <li><a href="register.html">Create Account</a></li>
+          <li><a href="contact.html">Book Express Repair</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">&copy; 2026 Akshat Mobiles. All rights reserved.</div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

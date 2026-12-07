@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Register a customer account at Akshat Mobiles for exclusive deals and service tracking.">
+  <title>Register | Akshat Mobiles</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <nav>
+      <a href="index.html" class="logo">Akshat<span>.Mobiles</span></a>
+      <ul id="navMenu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="products.html">Products &amp; Services</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="login.html">Login</a></li>
+        <li><a href="register.html" class="active">Register</a></li>
+      </ul>
+      <div class="nav-actions">
+        <div class="search-wrap">
+          <input type="search" id="siteSearchInput" class="search-input" placeholder="Search phones, repair..." aria-label="Search Akshat Mobiles">
+          <div id="searchResults" class="search-results" aria-live="polite"></div>
+        </div>
+        <button type="button" id="themeToggle" class="theme-toggle" aria-label="Switch to dark mode">🌙 Dark</button>
+        <button type="button" id="menuToggle" class="menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false">☰</button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <div class="form-box wide">
+      <h1>Create Customer Account</h1>
+      <p class="sub">Register with Akshat Mobiles for EMI offers, exchange bonuses, and repair updates</p>
+
+      <form id="registerForm" action="login.html" method="post" novalidate>
+        <div class="row">
+          <div>
+            <label for="fname">First Name</label>
+            <input type="text" id="fname" name="firstname" placeholder="First name" required>
+          </div>
+          <div>
+            <label for="lname">Last Name</label>
+            <input type="text" id="lname" name="lastname" placeholder="Last name" required>
+          </div>
+        </div>
+
+        <label for="remail">Email Address</label>
+        <input type="email" id="remail" name="email" placeholder="Enter your email" required>
+
+        <div class="row">
+          <div>
+            <label for="rphone">Mobile Number</label>
+            <input type="tel" id="rphone" name="phone" placeholder="10-digit mobile number" required>
+          </div>
+          <div>
+            <label for="rdob">Date of Birth</label>
+            <input type="date" id="rdob" name="dob" required>
+          </div>
+        </div>
+
+        <label>Account Type</label>
+        <div class="radio-group">
+          <label class="inline"><input type="radio" name="accountType" value="personal" required> Personal Buyer</label>
+          <label class="inline"><input type="radio" name="accountType" value="student"> Student Discount</label>
+          <label class="inline"><input type="radio" name="accountType" value="business"> Business / Bulk</label>
+        </div>
+
+        <label for="rbrand">Preferred Smartphone Brand</label>
+        <select id="rbrand" name="brand" required>
+          <option value="">-- Select preferred brand --</option>
+          <option value="Apple iPhone">Apple iPhone</option>
+          <option value="Samsung Galaxy">Samsung Galaxy</option>
+          <option value="OnePlus">OnePlus</option>
+          <option value="Xiaomi / Redmi">Xiaomi / Redmi</option>
+          <option value="Other">Other</option>
+        </select>
+
+        <div class="row">
+          <div>
+            <label for="rpass">Password</label>
+            <input type="password" id="rpass" name="password" placeholder="Min 6 chars (letters &amp; numbers)" required>
+          </div>
+          <div>
+            <label for="rcpass">Confirm Password</label>
+            <input type="password" id="rcpass" name="confirm" placeholder="Re-enter password" required>
+          </div>
+        </div>
+
+        <div class="terms-check">
+          <label class="inline"><input type="checkbox" name="terms" required> I agree to the Akshat Mobiles terms and privacy policy</label>
+        </div>
+
+        <button type="submit" class="btn">Create Account</button>
+        <div class="form-msg" aria-live="polite"></div>
+      </form>
+
+      <p class="form-foot">Already registered? <a href="login.html">Login here</a></p>
+    </div>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <div>
+        <h4>Akshat Mobiles</h4>
+        <p class="muted">Shop No. 12, Crystal Tech Plaza, Yagnik Road<br>Rajkot, Gujarat — 360001</p>
+      </div>
+      <div>
+        <h4>Store</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="products.html">Products &amp; Services</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Customer Account</h4>
+        <ul>
+          <li><a href="login.html">Customer Login</a></li>
+          <li><a href="register.html">Create Account</a></li>
+          <li><a href="contact.html">Book Express Repair</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">&copy; 2026 Akshat Mobiles. All rights reserved.</div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

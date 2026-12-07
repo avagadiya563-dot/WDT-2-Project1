@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 380" role="img" aria-label="Apple iPhone 16 Pro Series">
+  <defs>
+    <linearGradient id="g2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#18181b"/>
+      <stop offset="100%" stop-color="#3f3f46"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="380" fill="url(#g2)"/>
+  <circle cx="470" cy="110" r="110" fill="#fbbf24" opacity="0.12"/>
+  <rect x="115" y="54" width="142" height="272" rx="26" fill="#09090b" stroke="#d4d4d8" stroke-width="3"/>
+  <rect x="130" y="72" width="56" height="68" rx="14" fill="#18181b" stroke="#52525b"/>
+  <circle cx="148" cy="92" r="10" fill="#38bdf8"/>
+  <circle cx="170" cy="108" r="10" fill="#fbbf24"/>
+  <circle cx="148" cy="122" r="10" fill="#38bdf8"/>
+  <text x="315" y="145" fill="#fafafa" font-family="Segoe UI, Arial, sans-serif" font-size="30" font-weight="800">iPhone 16 Pro</text>
+  <text x="315" y="182" fill="#d4d4d8" font-family="Segoe UI, Arial, sans-serif" font-size="16">A18 Pro Chip • Titanium Body</text>
+  <text x="315" y="212" fill="#fbbf24" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700">Starting ₹1,19,900</text>
+  <rect x="315" y="236" width="150" height="36" rx="18" fill="#2563eb"/>
+  <text x="390" y="259" text-anchor="middle" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">In Stock Now</text>
+</svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 440" role="img" aria-label="Exchange and Zero Cost EMI Offers">
+  <defs>
+    <linearGradient id="s4" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="55%" stop-color="#be123c"/>
+      <stop offset="100%" stop-color="#f97316"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="440" fill="url(#s4)"/>
+  <circle cx="775" cy="215" r="150" fill="#fb923c" opacity="0.2"/>
+
+  <g transform="translate(86 88)">
+    <rect x="0" y="0" width="190" height="32" rx="16" fill="#fb7185" opacity="0.28"/>
+    <text x="95" y="21" text-anchor="middle" fill="#ffe4e6" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">SMART UPGRADE OFFERS</text>
+    <text x="0" y="84" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="40" font-weight="800">0% EMI &amp; Exchange</text>
+    <text x="0" y="122" fill="#ffedd5" font-family="Segoe UI, Arial, sans-serif" font-size="18">Best Value for Your Old Phone • Instant Approval</text>
+    <text x="0" y="156" fill="#fed7aa" font-family="Segoe UI, Arial, sans-serif" font-size="15">Student Discounts &amp; Free Tempered Glass on Every Purchase</text>
+  </g>
+
+  <g transform="translate(650 92)">
+    <rect x="0" y="0" width="215" height="245" rx="24" fill="#0f172a" stroke="#fdba74" stroke-width="2.5"/>
+    <text x="107" y="82" text-anchor="middle" fill="#fb923c" font-family="Segoe UI, Arial, sans-serif" font-size="48" font-weight="800">0%</text>
+    <text x="107" y="118" text-anchor="middle" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="700">NO COST EMI</text>
+    <rect x="34" y="148" width="147" height="36" rx="18" fill="#ea580c"/>
+    <text x="107" y="171" text-anchor="middle" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">UP TO 12 MONTHS</text>
+  </g>
+</svg>

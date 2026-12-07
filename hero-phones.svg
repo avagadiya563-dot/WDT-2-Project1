@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 460" role="img" aria-label="Akshat Mobiles Flagship Smartphones">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="55%" stop-color="#1e3a8a"/>
+      <stop offset="100%" stop-color="#0284c7"/>
+    </linearGradient>
+    <linearGradient id="screen1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#6366f1"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="screen2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#10b981"/>
+      <stop offset="100%" stop-color="#0ea5e9"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="460" rx="28" fill="url(#bgGrad)"/>
+  <circle cx="520" cy="95" r="110" fill="#38bdf8" opacity="0.14"/>
+  <circle cx="110" cy="380" r="130" fill="#6366f1" opacity="0.18"/>
+
+  <!-- Back Phone -->
+  <g transform="translate(335 72) rotate(8)">
+    <rect x="0" y="0" width="165" height="310" rx="26" fill="#0b1120" stroke="#94a3b8" stroke-width="3"/>
+    <rect x="10" y="12" width="145" height="286" rx="18" fill="url(#screen2)"/>
+    <rect x="55" y="18" width="55" height="12" rx="6" fill="#0b1120"/>
+    <circle cx="82" cy="145" r="42" fill="#ffffff" opacity="0.18"/>
+    <text x="82" y="152" text-anchor="middle" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700">5G</text>
+    <rect x="34" y="215" width="97" height="12" rx="6" fill="#ffffff" opacity="0.85"/>
+    <rect x="46" y="237" width="72" height="9" rx="4.5" fill="#ffffff" opacity="0.55"/>
+  </g>
+
+  <!-- Front Phone -->
+  <g transform="translate(155 55) rotate(-4)">
+    <rect x="0" y="0" width="185" height="345" rx="30" fill="#020617" stroke="#e2e8f0" stroke-width="3.5"/>
+    <rect x="11" y="13" width="163" height="319" rx="21" fill="url(#screen1)"/>
+    <rect x="64" y="22" width="58" height="14" rx="7" fill="#020617"/>
+    <circle cx="92" cy="128" r="46" fill="#ffffff" opacity="0.16"/>
+    <circle cx="92" cy="128" r="30" fill="#ffffff" opacity="0.22"/>
+    <text x="92" y="136" text-anchor="middle" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="800">AM</text>
+    <text x="92" y="206" text-anchor="middle" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700">Akshat Mobiles</text>
+    <text x="92" y="228" text-anchor="middle" fill="#e0f2fe" font-family="Segoe UI, Arial, sans-serif" font-size="11">Smartphones &amp; Care</text>
+    <rect x="42" y="260" width="100" height="30" rx="15" fill="#ffffff"/>
+    <text x="92" y="279" text-anchor="middle" fill="#1e3a8a" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700">Latest 5G</text>
+  </g>
+
+  <!-- Floating Badges -->
+  <rect x="38" y="42" width="138" height="34" rx="17" fill="#ffffff" opacity="0.16"/>
+  <text x="107" y="64" text-anchor="middle" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600">100% Genuine</text>
+  <rect x="442" y="388" width="160" height="36" rx="18" fill="#0f172a" opacity="0.72" stroke="#38bdf8"/>
+  <text x="522" y="411" text-anchor="middle" fill="#e0f2fe" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600">Easy 0% EMI</text>
+</svg>

@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Customer login for Akshat Mobiles warranty, orders, and repair tracking.">
+  <title>Customer Login | Akshat Mobiles</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <nav>
+      <a href="index.html" class="logo">Akshat<span>.Mobiles</span></a>
+      <ul id="navMenu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="products.html">Products &amp; Services</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="login.html" class="active">Login</a></li>
+        <li><a href="register.html">Register</a></li>
+      </ul>
+      <div class="nav-actions">
+        <div class="search-wrap">
+          <input type="search" id="siteSearchInput" class="search-input" placeholder="Search phones, repair..." aria-label="Search Akshat Mobiles">
+          <div id="searchResults" class="search-results" aria-live="polite"></div>
+        </div>
+        <button type="button" id="themeToggle" class="theme-toggle" aria-label="Switch to dark mode">🌙 Dark</button>
+        <button type="button" id="menuToggle" class="menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false">☰</button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <div class="form-box">
+      <h1>Customer Login</h1>
+      <p class="sub">Sign in to check your orders, EMI status, and repair warranty</p>
+
+      <form id="loginForm" action="index.html" method="post" novalidate>
+        <label for="lemail">Email Address</label>
+        <input type="email" id="lemail" name="email" placeholder="Enter your registered email" required>
+
+        <label for="lpass">Password</label>
+        <input type="password" id="lpass" name="password" placeholder="Min 6 chars (letters &amp; numbers)" required>
+
+        <button type="submit" class="btn">Login</button>
+        <div class="form-msg" aria-live="polite"></div>
+      </form>
+
+      <p class="form-foot">New to Akshat Mobiles? <a href="register.html">Create an account</a></p>
+    </div>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <div>
+        <h4>Akshat Mobiles</h4>
+        <p class="muted">Shop No. 12, Crystal Tech Plaza, Yagnik Road<br>Rajkot, Gujarat — 360001</p>
+      </div>
+      <div>
+        <h4>Store</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="products.html">Products &amp; Services</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Customer Account</h4>
+        <ul>
+          <li><a href="login.html">Customer Login</a></li>
+          <li><a href="register.html">Create Account</a></li>
+          <li><a href="contact.html">Book Express Repair</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">&copy; 2026 Akshat Mobiles. All rights reserved.</div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

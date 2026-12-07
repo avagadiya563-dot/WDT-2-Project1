@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact Akshat Mobiles for smartphone inquiries, exchange quotes, or repair booking.">
+  <title>Contact Us | Akshat Mobiles</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <nav>
+      <a href="index.html" class="logo">Akshat<span>.Mobiles</span></a>
+      <ul id="navMenu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="products.html">Products &amp; Services</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+        <li><a href="login.html">Login</a></li>
+        <li><a href="register.html">Register</a></li>
+      </ul>
+      <div class="nav-actions">
+        <div class="search-wrap">
+          <input type="search" id="siteSearchInput" class="search-input" placeholder="Search phones, repair..." aria-label="Search Akshat Mobiles">
+          <div id="searchResults" class="search-results" aria-live="polite"></div>
+        </div>
+        <button type="button" id="themeToggle" class="theme-toggle" aria-label="Switch to dark mode">🌙 Dark</button>
+        <button type="button" id="menuToggle" class="menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false">☰</button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Contact Akshat Mobiles</h1>
+    <p class="muted">Looking for a new smartphone quote, exchange price, or 60-minute repair slot? Reach out to our team.</p>
+
+    <div class="contact-wrap">
+      <div class="contact-info">
+        <div class="card">
+          <h3>📍 Showroom Address</h3>
+          <p class="muted">Shop No. 12, Crystal Tech Plaza, Yagnik Road, Rajkot, Gujarat — 360001</p>
+        </div>
+        <div class="card">
+          <h3>✉️ Email Support</h3>
+          <p class="muted">support@akshatmobiles.in</p>
+        </div>
+        <div class="card">
+          <h3>📞 Sales &amp; Repair Desk</h3>
+          <p class="muted">+91 98765 43210</p>
+        </div>
+        <div class="card">
+          <h3>⏰ Store Hours</h3>
+          <p class="muted">Monday – Sunday: 10:00 AM to 9:00 PM</p>
+        </div>
+      </div>
+
+      <div class="contact-form">
+        <form id="contactForm" class="card" action="#" method="post" novalidate>
+          <label for="cname">Full Name</label>
+          <input type="text" id="cname" name="name" placeholder="Enter your full name" required>
+
+          <div class="row">
+            <div>
+              <label for="cemail">Email Address</label>
+              <input type="email" id="cemail" name="email" placeholder="you@example.com" required>
+            </div>
+            <div>
+              <label for="cphone">Mobile Number</label>
+              <input type="tel" id="cphone" name="phone" placeholder="10-digit mobile number" required>
+            </div>
+          </div>
+
+          <label for="csubject">Inquiry Type / Subject</label>
+          <input type="text" id="csubject" name="subject" placeholder="e.g. iPhone 16 Pro Price / Screen Repair" required>
+
+          <label for="cmsg">Message</label>
+          <textarea id="cmsg" name="message" rows="5" placeholder="Write your question or device model details..." required></textarea>
+
+          <button type="submit" class="btn">Send Inquiry</button>
+          <div class="form-msg" aria-live="polite"></div>
+        </form>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <div>
+        <h4>Akshat Mobiles</h4>
+        <p class="muted">Shop No. 12, Crystal Tech Plaza, Yagnik Road<br>Rajkot, Gujarat — 360001</p>
+      </div>
+      <div>
+        <h4>Store</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="products.html">Products &amp; Services</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Customer Account</h4>
+        <ul>
+          <li><a href="login.html">Customer Login</a></li>
+          <li><a href="register.html">Create Account</a></li>
+          <li><a href="contact.html">Book Express Repair</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">&copy; 2026 Akshat Mobiles. All rights reserved.</div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
